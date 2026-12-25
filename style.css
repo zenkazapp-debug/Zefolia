@@ -10,3 +10,4 @@ p, ul, ol { margin:0 0 14px; } li { margin-bottom:6px; } a { color:var(--lien); 
 .carte { background:var(--carte); border-radius:18px; padding:18px 22px; margin:0 0 14px; }
 details { background:var(--carte); border-radius:16px; padding:14px 20px; margin:0 0 10px; } summary { font-weight:600; cursor:pointer; } details > :nth-child(2) { margin-top:10px; } details > :last-child { margin-bottom:4px; }
 footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--trait); color:var(--second); font-size:15px; }
+@media (max-width: 400px) { h1 { font-size:27px; } .tete { gap:14px; } .tete img { width:60px; height:60px; border-radius:14px; } }
